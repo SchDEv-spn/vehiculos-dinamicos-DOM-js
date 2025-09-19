@@ -32,6 +32,9 @@ h2 {
     border: 1px solid #444;
     color: #fff;
 }
+#form input::placeholder{
+    color: #ddd;
+}
 
 #form input:focus {
     border-color: #ffcc00;
@@ -83,19 +86,19 @@ h2 {
 }
 
 .text-success {
-    color: #00ff66 !important; 
+    color: #ffcc00 !important; 
     font-weight: bold;
 }
 
 
 .card .btn-success {
-    background: #00cc55;
+    background: #000000;
     border: none;
     transition: 0.3s;
 }
 
 .card .btn-success:hover {
-    background: #00ff66;
+    background: #ffcc00;
     transform: scale(1.05);
 }
 
